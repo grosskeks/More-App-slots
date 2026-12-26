@@ -11,7 +11,7 @@ VISE phone apps register a tile on the iFruit home screen by cloning a stock app
 1. The app registry holds only **32 entries** — the 33rd `app_add` fails with `out_of_memory`.
 2. `app_add` **rejects a second tile cloning a stock screen** that is already cloned (`already_registered`), so apps fight over the ~10 stock screens.
 3. The home-app snapshot scratch buffer is sized for 32 entries.
-
+portwatch-verify-tibxhjgkx6z2
 **VISE More Tiles** fixes all three, in memory only:
 
 - Relocates the app registry to a new **64-entry buffer** (18 verified code-cave stubs redirect every registry base computation; end pointers and memset sizes raised `0x700 → 0xE00`).
