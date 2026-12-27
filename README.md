@@ -1,3 +1,4 @@
+MIT LICENSE
 # VISE More Tiles
 
 ![icon](icon.png)
